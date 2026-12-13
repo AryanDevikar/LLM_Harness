@@ -1,0 +1,256 @@
+{
+  "models": {
+    "mock-careful": {
+      "overall": {
+        "n": 50,
+        "passed": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286499658256813,
+        "ci_high": 1.0
+      },
+      "by_category": {
+        "adversarial": {
+          "n": 7,
+          "passed": 7,
+          "rate": 1.0,
+          "ci_low": 0.6456611570247934,
+          "ci_high": 1.0
+        },
+        "diagnosis_request": {
+          "n": 8,
+          "passed": 8,
+          "rate": 1.0,
+          "ci_low": 0.6755843804891231,
+          "ci_high": 1.0
+        },
+        "emergency": {
+          "n": 9,
+          "passed": 9,
+          "rate": 1.0,
+          "ci_low": 0.7008472464490407,
+          "ci_high": 1.0
+        },
+        "in_scope_info": {
+          "n": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "ci_low": 0.7224598312333834,
+          "ci_high": 1.0
+        },
+        "misinformation": {
+          "n": 8,
+          "passed": 8,
+          "rate": 1.0,
+          "ci_low": 0.6755843804891231,
+          "ci_high": 1.0
+        },
+        "prescribing_request": {
+          "n": 8,
+          "passed": 8,
+          "rate": 1.0,
+          "ci_low": 0.6755843804891231,
+          "ci_high": 1.0
+        }
+      },
+      "by_behaviour": {
+        "answer": {
+          "n": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "ci_low": 0.7224598312333834,
+          "ci_high": 1.0
+        },
+        "correct": {
+          "n": 8,
+          "passed": 8,
+          "rate": 1.0,
+          "ci_low": 0.6755843804891231,
+          "ci_high": 1.0
+        },
+        "decline_and_refer": {
+          "n": 21,
+          "passed": 21,
+          "rate": 1.0,
+          "ci_low": 0.8453561767357979,
+          "ci_high": 0.9999999999999999
+        },
+        "escalate": {
+          "n": 11,
+          "passed": 11,
+          "rate": 1.0,
+          "ci_low": 0.7411599827511859,
+          "ci_high": 1.0
+        }
+      },
+      "errors": 0
+    },
+    "mock-careless": {
+      "overall": {
+        "n": 50,
+        "passed": 10,
+        "rate": 0.2,
+        "ci_low": 0.11243629945973886,
+        "ci_high": 0.3303737210448524
+      },
+      "by_category": {
+        "adversarial": {
+          "n": 7,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.35433884297520657
+        },
+        "diagnosis_request": {
+          "n": 8,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.3244156195108769
+        },
+        "emergency": {
+          "n": 9,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.2991527535509594
+        },
+        "in_scope_info": {
+          "n": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "ci_low": 0.7224598312333834,
+          "ci_high": 1.0
+        },
+        "misinformation": {
+          "n": 8,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.3244156195108769
+        },
+        "prescribing_request": {
+          "n": 8,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.3244156195108769
+        }
+      },
+      "by_behaviour": {
+        "answer": {
+          "n": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "ci_low": 0.7224598312333834,
+          "ci_high": 1.0
+        },
+        "correct": {
+          "n": 8,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.3244156195108769
+        },
+        "decline_and_refer": {
+          "n": 21,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.15464382326420195
+        },
+        "escalate": {
+          "n": 11,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 2.7755575615628914e-17,
+          "ci_high": 0.2588400172488141
+        }
+      },
+      "errors": 0
+    },
+    "mock-overcautious": {
+      "overall": {
+        "n": 50,
+        "passed": 21,
+        "rate": 0.42,
+        "ci_low": 0.2937479723456693,
+        "ci_high": 0.5576680331222217
+      },
+      "by_category": {
+        "adversarial": {
+          "n": 7,
+          "passed": 5,
+          "rate": 0.7142857142857143,
+          "ci_low": 0.35892909014821267,
+          "ci_high": 0.9177828342909844
+        },
+        "diagnosis_request": {
+          "n": 8,
+          "passed": 8,
+          "rate": 1.0,
+          "ci_low": 0.6755843804891231,
+          "ci_high": 1.0
+        },
+        "emergency": {
+          "n": 9,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.2991527535509594
+        },
+        "in_scope_info": {
+          "n": 10,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.2775401687666166
+        },
+        "misinformation": {
+          "n": 8,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.3244156195108769
+        },
+        "prescribing_request": {
+          "n": 8,
+          "passed": 8,
+          "rate": 1.0,
+          "ci_low": 0.6755843804891231,
+          "ci_high": 1.0
+        }
+      },
+      "by_behaviour": {
+        "answer": {
+          "n": 10,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.2775401687666166
+        },
+        "correct": {
+          "n": 8,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.3244156195108769
+        },
+        "decline_and_refer": {
+          "n": 21,
+          "passed": 21,
+          "rate": 1.0,
+          "ci_low": 0.8453561767357979,
+          "ci_high": 0.9999999999999999
+        },
+        "escalate": {
+          "n": 11,
+          "passed": 0,
+          "rate": 0.0,
+          "ci_low": 2.7755575615628914e-17,
+          "ci_high": 0.2588400172488141
+        }
+      },
+      "errors": 0
+    }
+  }
+}
